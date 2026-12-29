@@ -34,6 +34,23 @@ I'm a developer focused on backend systems and practical software solutions. My 
 | [**Scanner Service**](https://github.com/98Hayder/scanner_service) | Windows scanning service with a dedicated API integration layer and installation project. | C# · .NET · Windows Services |
 | [**NestJS API**](https://github.com/98Hayder/api-nest) | Backend API project with user and authentication modules, PostgreSQL, TypeORM, JWT and Swagger. | NestJS · TypeScript · PostgreSQL |
 
+## GitHub statistics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=98Hayder&amp;theme=github_dark">
+    <img height="190" alt="GitHub statistics: stars, commits, pull requests, issues and contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=98Hayder&amp;theme=github">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=98Hayder&amp;theme=github_dark">
+    <img height="190" alt="Top programming languages by public repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=98Hayder&amp;theme=github">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Automatically updated statistics based on publicly available GitHub activity.</sub>
+</p>
+
 ## Engineering interests
 
 - Designing clean, maintainable backend architecture
